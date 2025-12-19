@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<head>
+		<title>Dashboard page</title>
+		<style>
+			body{
+				background-color: green;
+				color: white;	
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Welcome to Emp Dashboard Page</h1>
+		
+		<h1>Name :<span th:text="${emp.name}"></span></h1>
+		<h1>MailId :<span th:text="${emp.email}"></span></h1>
+		
+		<a href="/logout">Logout</a>
+	</body>
+</html>
